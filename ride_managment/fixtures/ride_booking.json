@@ -1,0 +1,79 @@
+[
+ {
+  "booking_date": "2025-12-01",
+  "customer": "Customer 1",
+  "customer_name": "Customer 1 ",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 10.0,
+  "make": "BMW",
+  "modified": "2025-12-23 16:50:44.500209",
+  "name": "BMW S6101-2025-0001",
+  "phone_number": "7984477437",
+  "price_per_km": 30.0,
+  "return_date": "2025-12-02",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "BMW S6101-2025-0001",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 1000.0,
+    "parent": "BMW S6101-2025-0001",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "total_amount": 2800.0,
+  "type": "4 wheeler",
+  "vehicle": "BMW S6101"
+ },
+ {
+  "booking_date": "2025-12-08",
+  "customer": "Customer 1",
+  "customer_name": "Customer 1 ",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 20.0,
+  "make": "BMW",
+  "modified": "2025-12-23 16:52:00.364638",
+  "name": "BMW S6101-2025-0002",
+  "phone_number": "7984477437",
+  "price_per_km": 30.0,
+  "return_date": "2025-12-09",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "BMW S6101-2025-0002",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   }
+  ],
+  "total_amount": 2100.0,
+  "type": "4 wheeler",
+  "vehicle": "BMW S6101"
+ },
+ {
+  "booking_date": "2025-12-05",
+  "customer": "Customer 1",
+  "customer_name": "Customer 1 ",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 50.0,
+  "make": "Yamaha",
+  "modified": "2025-12-23 16:52:28.698365",
+  "name": "FZ Yamaha-2025-0003",
+  "phone_number": "7984477437",
+  "price_per_km": 10.0,
+  "return_date": "2025-12-06",
+  "services": [],
+  "total_amount": 500.0,
+  "type": "2 Wheel",
+  "vehicle": "FZ Yamaha"
+ }
+]

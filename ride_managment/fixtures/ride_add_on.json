@@ -1,0 +1,35 @@
+[
+ {
+  "amount": 1500.0,
+  "docstatus": 0,
+  "doctype": "Ride Add On",
+  "modified": "2025-12-23 16:50:44.500209",
+  "name": "jjtlnkfogd",
+  "parent": "BMW S6101-2025-0001",
+  "parentfield": "services",
+  "parenttype": "Ride Booking",
+  "service": "Tourist Guides"
+ },
+ {
+  "amount": 1500.0,
+  "docstatus": 0,
+  "doctype": "Ride Add On",
+  "modified": "2025-12-23 16:52:00.364638",
+  "name": "kbjgspecdu",
+  "parent": "BMW S6101-2025-0002",
+  "parentfield": "services",
+  "parenttype": "Ride Booking",
+  "service": "Tourist Guides"
+ },
+ {
+  "amount": 1000.0,
+  "docstatus": 0,
+  "doctype": "Ride Add On",
+  "modified": "2025-12-23 16:50:44.500209",
+  "name": "jjt2cmucd7",
+  "parent": "BMW S6101-2025-0001",
+  "parentfield": "services",
+  "parenttype": "Ride Booking",
+  "service": "Travel Insurance"
+ }
+]
